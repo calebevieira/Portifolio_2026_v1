@@ -193,7 +193,7 @@ img{ max-width: 100%; display:block; }
 .stat-title{ color: var(--muted-2); font-size: 12px; margin-bottom: 4px; }
 .stat-value{ font-weight: 700; font-size: 13px; }
 
-/* Panels + grids */
+
 .grid-2{
   display:grid;
   grid-template-columns: repeat(2, minmax(0,1fr));

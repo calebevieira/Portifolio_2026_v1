@@ -21,7 +21,7 @@ mail_settings = {
 app.config.update(mail_settings)
 mail = Mail(app)
 
-# Destino = meu próprio e-mail
+
 DESTINO = os.getenv("EMAIL")
 
 
@@ -65,7 +65,7 @@ def send():
         )
 
         mail.send(msg)
-        flash("Mensagem enviada com sucesso! ✅")
+        flash("Mensagem enviada com sucesso! Em breve entrarei em contato.")
         return redirect("/#contato")
 
     except Exception:
